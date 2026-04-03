@@ -1,0 +1,182 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap'); (неиспользовано)*/
+
+/* ===(CSS)=== */
+
+
+*{
+    margin:0;
+    font-optical-sizing: auto;
+    font-style: normal; 
+}
+@font-face {
+    font-family: 'Minecraft';
+    src: url('fonts/MCRegular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Minecraft';
+    src: url('fonts/MCBold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+body {
+    font-family: 'Minecraft', Arial, sans-serif;
+    font-size:21px;
+    text-shadow: 2px 2px 0px rgb(29, 29, 29);
+}
+header{
+    justify-content: space-around;
+    background-color: rgb(0, 30, 0);
+    display: flex;
+    align-items: center;
+    position:fixed;
+    width: 100%;
+    top: 0;
+}
+nav{
+    width: 80%;
+
+}
+nav>ul>li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+nav>ul{
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+}
+.navcriper{
+    width: 50px;
+    height: 100px;
+}
+main{
+    background-image: linear-gradient(rgba(8, 65, 0, 0.782), rgba(0, 0, 0, 0.5)), url(images/фон.png);
+    min-height: auto;
+    padding-bottom: 3%;
+
+    background-attachment: fixed;
+    color: white;
+    padding: 3%;
+    margin-top: 12vh;
+}
+.wrap{
+    display: flex;
+    justify-content: space-around;
+    margin: 30px 0;
+}
+h1{
+    text-align: center;
+    font-size: 30px;
+}
+h2{
+    text-align: center;
+    margin: 30px 0;
+}
+footer{
+    background-color: rgb(0, 15, 0);
+    height: 12vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: white;
+}
+.burger{
+    display: flex;
+    flex-direction: column;
+    width: 30px;
+    height: 22px;
+    justify-content: space-around;
+    cursor: pointer;
+}
+.burger span{
+    height: 1px;
+    width: 25px;
+    background-color: white;
+}
+.burger.active span:nth-child(1){
+    transform: rotate(45deg) translateY(8px);
+
+}
+.burger.active span:nth-child(2){
+    display: none;
+}
+.burger.active span:nth-child(3){
+    transform: rotate(-45deg) translateY(-8px); 
+}
+/* ===== АДАПТАЦИЯ ДЛЯ ТЕЛЕФОНОВ ===== */
+
+/* все проблемы только здесь😭😭😭 */
+
+@media (max-width: 768px) {
+    html, body {
+        max-width: 100%;
+        overflow-x: hidden;
+        background-color: rgb(0, 30, 0);
+    }
+
+    header {
+        position: static;
+        flex-direction: row;
+        padding: 5px 10px;
+    }
+
+    .navcriper {
+        width: 50px;
+        height: auto;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 6px;
+        padding: 0;
+        margin: 0;
+        align-items: center;
+        justify-content: flex-end;
+    }
+
+    nav ul li a {
+        font-size: 14px;
+        white-space: nowrap;
+    }
+
+    .wrap {
+        flex-direction: column;
+        text-align: left;
+    }
+
+    .wrap img {
+        display: block;
+        margin: 20px auto 0;
+        max-width: 70%;
+        height: auto;
+    }
+
+    main {
+        padding: 5%;
+        margin-top: 10px;
+        padding-top: 2%;
+    }
+
+    body {
+        font-size: 18px;
+        margin: 0;
+        padding: 0;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+} /* написал ии, я себе реально бы голову на две части поломал бы */
+
+
+/* конец? */
+
